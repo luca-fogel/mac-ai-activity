@@ -1,5 +1,7 @@
 # AI Activity
 
+[![CI](https://github.com/luca-fogel/mac-ai-activity/actions/workflows/ci.yml/badge.svg)](https://github.com/luca-fogel/mac-ai-activity/actions/workflows/ci.yml)
+
 A live instrument panel for local AI inference on macOS. It watches whatever
 engine you already run — llama.cpp, MLX, Ollama, LocalAI — and answers the
 question none of their UIs do: **what did that generation actually cost?**
